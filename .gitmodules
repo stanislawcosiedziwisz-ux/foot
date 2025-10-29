@@ -1,0 +1,6 @@
+[submodule "tllist"]
+	path = tllist
+	url = https://codeberg.org/dnkl/tllist.git
+[submodule "fcft"]
+	path = fcft
+	url = https://codeberg.org/dnkl/fcft.git
